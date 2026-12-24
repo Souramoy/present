@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Express",
+  "description": "A magical private Christmas messaging experience for 10 friends with secret text and voice wishes, Marvel collectible identities, an evolving Christmas Village, and a server-controlled reveal on 25 December 2026 at 00:00 IST.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
